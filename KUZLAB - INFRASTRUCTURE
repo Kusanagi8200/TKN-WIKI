@@ -1,30 +1,36 @@
-# THE KUZ NETWORK - Infrastructure
+# THE KUZ NETWORK - Current Infrastructure
 
-**Status - Superseded by the maintained architecture reference on 2026-12-02**
+**Architecture reference --> 2026-12-02**
 
-The historical infrastructure description previously stored in this file is preserved in the GitHub backup branch:
+This file is a short entry point to the current architecture and project inventory.
 
-- [Backup before the 2026-12-02 refresh](https://github.com/Kusanagi8200/TKN-WIKI/tree/backup/tkn-wiki-pre-refresh-20261202)
+**[Open the current architecture, connectors, current project directory and Mermaid synoptic](README.md)**
 
-## Current documentation
+## Current infrastructure
 
-**[Open the full architecture, service inventory, connectors and Mermaid synoptic](README.md)**
+- **fhc2** --> Primary private AI laboratory, KUZAI-CHAT, Mini-Kuzai and video creation.
+- **fhc** --> Secondary llama.cpp node for KUZ-LLM-DUO-PROJECT.
+- **Infomaniak VPS Lite** --> KUZAI.ORG website and KUZ-DIN publishing service.
+- **LWS** --> Domain registration and authoritative DNS.
+- **Android / Termux** --> SSH and reviewed Git diagnostic reports.
+- **GitHub** --> Version control, development evidence, Discussions and release receipts.
 
-The current architecture distinguishes:
+## Current projects
 
-- **fhc2** - Primary private local AI workstation, KUZAI-CHAT and Mini-Kuzai research.
-- **fhc** - Secondary private inference node for Local LLM Duo.
-- **Infomaniak VPS Lite** - Public KUZAI.ORG website and KUZ-DIN integration service.
-- **LWS** - Domain registration and authoritative DNS, not a second hosting VPS.
-- **GitHub** - 30 accessible repositories, documentation, Discussions and verified receipts.
-- **Android / Termux** - Mobile SSH, Git operations and diagnostic capture.
-- **External platforms** - LinkedIn, YouTube and Base Sepolia testnet under their documented integration boundaries.
+- KUZAI-CHAT
+- KUZAI.ORG-VS2
+- KUZ-LLM-DUO-PROJECT
+- Mini-Kuzai
+- Mini-Kuzai_YOUTUBE
+- KUZ-DIN
+- KUZ-CYBER
+- KUZ-TERMUX-RESULTS
+- KUZ-METRIKS
+- KuzFollow
+- KUZCOIN
+- TKN-WIKI
 
-The current lab uses **llama.cpp**, SearXNG, Piper and GIT-RAG. Research also includes the Mini-Kuzai Transformer built from scratch.
-
-Legacy application services such as Portainer, n8n, Uptime Kuma, BookStack, Kanboard, AzuraCast and KUZ-METRIKS are inventoried in the main README, with runtime status to be revalidated.
-
-**Do not use the former server map, DNS table or static exports from this file as a deployment baseline.** The main README is the canonical source and identifies where fresh host verification is still required.
+The canonical README documents the separate runtime and research states of these projects. **A current project does not automatically imply a running production service.**
 
 ---
 
