@@ -1,4 +1,4 @@
-# THE KUZ NETWORK - Current Projects and Architecture
+#### **`THE KUZ NETWORK - CURRENT PROJECTS AND ARCHITECTURE`**
 
 **BUILD LOCAL. KEEP CONTROL. OWN THE STACK.**
 
@@ -8,7 +8,10 @@ This wiki covers the **current THE KUZ NETWORK project portfolio**, its operatin
 
 **Scope rule -->** A current development project is not necessarily a deployed production service. Architecture and published evidence are documented separately from runtime availability; no live host inspection was performed for this update.
 
-## 1. Overview
+
+---
+
+#### **`1. OVERVIEW`**
 
 THE KUZ NETWORK combines a private Linux AI lab, a public website, development repositories and controlled integrations with external platforms.
 
@@ -23,7 +26,10 @@ THE KUZ NETWORK combines a private Linux AI lab, a public website, development r
 | Experimental blockchain | **KUZCOIN** | ERC-20 test token on Base Sepolia, not deployed |
 | Documentation | **TKN-WIKI** | This current architecture reference |
 
-## 2. Infrastructure
+
+---
+
+#### **`2. INFRASTRUCTURE`**
 
 | System | Function | Documented details | Access |
 |---|---|---|---|
@@ -38,7 +44,10 @@ The hosting model contains **one documented public VPS on Infomaniak**. The prev
 
 **Isolation** - The local AI workloads on fhc2/fhc are not exposed through the public KUZAI.ORG frontend demonstration.
 
-## 3. Current architecture synoptic
+
+---
+
+#### **`3. CURRENT ARCHITECTURE SYNOPTIC`**
 
 ~~~mermaid
 flowchart TB
@@ -95,7 +104,10 @@ flowchart TB
 
 **Legend** - Solid connectors are documented architecture paths. Dashed connectors indicate a current project with an unverified runtime integration or an operation not yet deployed. The diagram does not confirm real-time reachability.
 
-## 4. KUZAI-CHAT - Local AI application
+
+---
+
+#### **`4. KUZAI-CHAT - LOCAL AI APPLICATION`**
 
 **Repository -->** https://github.com/Kusanagi8200/KUZAI-CHAT
 
@@ -124,7 +136,10 @@ Main capabilities:
 
 Validate bound ports and active services on fhc2 before operational use.
 
-## 5. KUZAI.ORG-VS2 - Public website and demonstration
+
+---
+
+#### **`5. KUZAI.ORG-VS2 - PUBLIC WEBSITE AND DEMONSTRATION`**
 
 **Repository -->** https://github.com/Kusanagi8200/KUZAI.ORG-VS2
 
@@ -138,7 +153,10 @@ The website presents the project, its milestones and a **frontend-only** demonst
 
 KUZAI.ORG-VS2 and KUZAI-CHAT follow separate release cycles.
 
-## 6. KUZ-LLM-DUO-PROJECT - Two-model experiment
+
+---
+
+#### **`6. KUZ-LLM-DUO-PROJECT - TWO-MODEL EXPERIMENT`**
 
 **Repository -->** https://github.com/Kusanagi8200/KUZ-LLM-DUO-PROJECT
 
@@ -149,7 +167,10 @@ KUZAI.ORG-VS2 and KUZAI-CHAT follow separate release cycles.
 
 The Python orchestrator coordinates an A/B model conversation over the LAN, preserving turn order, prompts and transcripts. This is a private research system distinct from the main KUZAI-CHAT user-facing workflow.
 
-## 7. Mini-Kuzai - Original Transformer research
+
+---
+
+#### **`7. MINI-KUZAI - ORIGINAL TRANSFORMER RESEARCH`**
 
 **Repository -->** https://github.com/Kusanagi8200/Mini-Kuzai
 
@@ -172,7 +193,10 @@ Mini-Kuzai develops a decoder-only Transformer from scratch with Python, PyTorch
 
 Mini-Kuzai is a **research model**, not the production model used by KUZAI-CHAT. Do not start new training without authorization.
 
-## 8. Publishing pipeline - KUZ-DIN and YouTube
+
+---
+
+#### **`8. PUBLISHING PIPELINE - KUZ-DIN AND YOUTUBE`**
 
 **KUZ-DIN -->** \`Kusanagi8200/KUZ-DIN\` (private)
 
@@ -192,7 +216,10 @@ Validated cross-channel process:
 
 **Publication policy -->** From V83 onward, the eligible FINAL publication uses the native-video flow rather than a duplicate text-only FINAL post. The START text path remains separate. Company-page reposting is manual.
 
-## 9. Current operations and utility projects
+
+---
+
+#### **`9. CURRENT OPERATIONS AND UTILITY PROJECTS`**
 
 | Project | Repository | Purpose | Documented state |
 |---|---|---|---|
@@ -206,7 +233,10 @@ A current repository or documented integration does not prove that its service i
 
 **Security and recovery** - fhc2 has a documented external Timeshift snapshot. VPS restoration coverage and current offsite backups must be verified before disruptive changes. Never publish secrets, private credentials or unreviewed command outputs.
 
-## 10. KUZCOIN - ERC-20 testnet project
+
+---
+
+#### **`10. KUZCOIN - ERC-20 TESTNET PROJECT`**
 
 **Repository -->** https://github.com/Kusanagi8200/KUZCOIN
 
@@ -224,7 +254,10 @@ A current repository or documented integration does not prove that its service i
 
 KUZCOIN explores wallet addresses, EVM transactions, transfers and gas payment with test ETH. It does not host a new blockchain on the VPS.
 
-## 11. Connector inventory
+
+---
+
+#### **`11. CONNECTOR INVENTORY`**
 
 | From | To | Connector | Role |
 |---|---|---|---|
@@ -246,7 +279,10 @@ KUZCOIN explores wallet addresses, EVM transactions, transfers and gas payment w
 | KUZ-METRIKS | Public site | Analytics beacon integration | Runtime to verify |
 | KUZCOIN | Base Sepolia | EVM JSON-RPC | Planned testnet transactions |
 
-## 12. Current project repositories
+
+---
+
+#### **`12. CURRENT PROJECT REPOSITORIES`**
 
 This is a **scope-controlled project index**, not a complete list of all repositories visible in the account.
 
@@ -265,7 +301,10 @@ This is a **scope-controlled project index**, not a complete list of all reposit
 | Blockchain experiment | [KUZCOIN](https://github.com/Kusanagi8200/KUZCOIN) |
 | Architecture reference | [TKN-WIKI](https://github.com/Kusanagi8200/TKN-WIKI) |
 
-## 13. Verification priorities
+
+---
+
+#### **`13. VERIFICATION PRIORITIES`**
 
 1. Confirm the current Infomaniak Apache virtual hosts, KUZ-DIN service and DNS mappings.
 2. Verify fhc2 / fhc inference, GIT-RAG, search, voice and multi-model orchestration services.
