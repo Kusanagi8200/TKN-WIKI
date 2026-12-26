@@ -1,5 +1,7 @@
 #### **`THE KUZ NETWORK - CURRENT PROJECTS AND ARCHITECTURE`**
 
+[![GITHUB](https://img.shields.io/badge/GITHUB-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/Kusanagi8200/TKN-WIKI)&#8202;![DOCUMENTATION](https://img.shields.io/badge/DOCUMENTATION-555555?style=flat-square)&#8202;![ARCHITECTURE](https://img.shields.io/badge/ARCHITECTURE-555555?style=flat-square)&#8202;![LOCAL AI](https://img.shields.io/badge/LOCAL%20AI-555555?style=flat-square)
+
 **BUILD LOCAL. KEEP CONTROL. OWN THE STACK.**
 
 **Reference date --> 2026-12-02**
@@ -8,6 +10,15 @@ This wiki covers the **current THE KUZ NETWORK project portfolio**, its operatin
 
 **Scope rule -->** A current development project is not necessarily a deployed production service. Architecture and published evidence are documented separately from runtime availability; no live host inspection was performed for this update.
 
+
+---
+
+#### **`TABLE OF CONTENTS`**
+
+Select a section to expand or collapse its contents. All sections are closed by default.
+
+<details>
+<summary><strong><code>1. OVERVIEW</code></strong></summary>
 
 ---
 
@@ -27,6 +38,11 @@ THE KUZ NETWORK combines a private Linux AI lab, a public website, development r
 | Documentation | **TKN-WIKI** | This current architecture reference |
 
 
+</details>
+
+<details>
+<summary><strong><code>2. INFRASTRUCTURE</code></strong></summary>
+
 ---
 
 #### **`2. INFRASTRUCTURE`**
@@ -44,6 +60,11 @@ The hosting model contains **one documented public VPS on Infomaniak**. The prev
 
 **Isolation** - The local AI workloads on fhc2/fhc are not exposed through the public KUZAI.ORG frontend demonstration.
 
+
+</details>
+
+<details>
+<summary><strong><code>3. CURRENT ARCHITECTURE SYNOPTIC</code></strong></summary>
 
 ---
 
@@ -105,6 +126,11 @@ flowchart TB
 **Legend** - Solid connectors are documented architecture paths. Dashed connectors indicate a current project with an unverified runtime integration or an operation not yet deployed. The diagram does not confirm real-time reachability.
 
 
+</details>
+
+<details>
+<summary><strong><code>4. KUZAI-CHAT - LOCAL AI APPLICATION</code></strong></summary>
+
 ---
 
 #### **`4. KUZAI-CHAT - LOCAL AI APPLICATION`**
@@ -137,6 +163,11 @@ Main capabilities:
 Validate bound ports and active services on fhc2 before operational use.
 
 
+</details>
+
+<details>
+<summary><strong><code>5. KUZAI.ORG-VS2 - PUBLIC WEBSITE AND DEMONSTRATION</code></strong></summary>
+
 ---
 
 #### **`5. KUZAI.ORG-VS2 - PUBLIC WEBSITE AND DEMONSTRATION`**
@@ -154,6 +185,11 @@ The website presents the project, its milestones and a **frontend-only** demonst
 KUZAI.ORG-VS2 and KUZAI-CHAT follow separate release cycles.
 
 
+</details>
+
+<details>
+<summary><strong><code>6. KUZ-LLM-DUO-PROJECT - TWO-MODEL EXPERIMENT</code></strong></summary>
+
 ---
 
 #### **`6. KUZ-LLM-DUO-PROJECT - TWO-MODEL EXPERIMENT`**
@@ -167,6 +203,11 @@ KUZAI.ORG-VS2 and KUZAI-CHAT follow separate release cycles.
 
 The Python orchestrator coordinates an A/B model conversation over the LAN, preserving turn order, prompts and transcripts. This is a private research system distinct from the main KUZAI-CHAT user-facing workflow.
 
+
+</details>
+
+<details>
+<summary><strong><code>7. MINI-KUZAI - ORIGINAL TRANSFORMER RESEARCH</code></strong></summary>
 
 ---
 
@@ -194,6 +235,11 @@ Mini-Kuzai develops a decoder-only Transformer from scratch with Python, PyTorch
 Mini-Kuzai is a **research model**, not the production model used by KUZAI-CHAT. Do not start new training without authorization.
 
 
+</details>
+
+<details>
+<summary><strong><code>8. PUBLISHING PIPELINE - KUZ-DIN AND YOUTUBE</code></strong></summary>
+
 ---
 
 #### **`8. PUBLISHING PIPELINE - KUZ-DIN AND YOUTUBE`**
@@ -217,6 +263,11 @@ Validated cross-channel process:
 **Publication policy -->** From V83 onward, the eligible FINAL publication uses the native-video flow rather than a duplicate text-only FINAL post. The START text path remains separate. Company-page reposting is manual.
 
 
+</details>
+
+<details>
+<summary><strong><code>9. CURRENT OPERATIONS AND UTILITY PROJECTS</code></strong></summary>
+
 ---
 
 #### **`9. CURRENT OPERATIONS AND UTILITY PROJECTS`**
@@ -233,6 +284,11 @@ A current repository or documented integration does not prove that its service i
 
 **Security and recovery** - fhc2 has a documented external Timeshift snapshot. VPS restoration coverage and current offsite backups must be verified before disruptive changes. Never publish secrets, private credentials or unreviewed command outputs.
 
+
+</details>
+
+<details>
+<summary><strong><code>10. KUZCOIN - ERC-20 TESTNET PROJECT</code></strong></summary>
 
 ---
 
@@ -254,6 +310,11 @@ A current repository or documented integration does not prove that its service i
 
 KUZCOIN explores wallet addresses, EVM transactions, transfers and gas payment with test ETH. It does not host a new blockchain on the VPS.
 
+
+</details>
+
+<details>
+<summary><strong><code>11. CONNECTOR INVENTORY</code></strong></summary>
 
 ---
 
@@ -280,6 +341,11 @@ KUZCOIN explores wallet addresses, EVM transactions, transfers and gas payment w
 | KUZCOIN | Base Sepolia | EVM JSON-RPC | Planned testnet transactions |
 
 
+</details>
+
+<details>
+<summary><strong><code>12. CURRENT PROJECT REPOSITORIES</code></strong></summary>
+
 ---
 
 #### **`12. CURRENT PROJECT REPOSITORIES`**
@@ -302,6 +368,11 @@ This is a **scope-controlled project index**, not a complete list of all reposit
 | Architecture reference | [TKN-WIKI](https://github.com/Kusanagi8200/TKN-WIKI) |
 
 
+</details>
+
+<details>
+<summary><strong><code>13. VERIFICATION PRIORITIES</code></strong></summary>
+
 ---
 
 #### **`13. VERIFICATION PRIORITIES`**
@@ -313,6 +384,8 @@ This is a **scope-controlled project index**, not a complete list of all reposit
 5. Verify the backup and restore plan before any high-risk security action.
 
 **Source priority -->** Current project READMEs and signed/recorded delivery evidence. This document describes the current project portfolio; it deliberately does not include unrelated archived installations.
+
+</details>
 
 ---
 
